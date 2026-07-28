@@ -13,7 +13,7 @@
 
 ### 👋 About Me
 
-- 🌱 Current Job Role: **GenAI&LLM Specialist**
+- 🌱 Current Job Role: **Senior GenAI&LLM Specialist**
 - 🎓 M.Tech from **IIT Kharagpur** 
 - 🧠 Passionate about: **LLMs,GANS,Image processing, Python, Statistics**
 - 💌 Reach me at: **akshay.aiml007@gmail.com**
